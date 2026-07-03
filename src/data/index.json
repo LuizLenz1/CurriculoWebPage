@@ -1,0 +1,67 @@
+{
+  "skills": [
+    {
+      "id": 1,
+      "src": "./img/feather-pen-1.png",
+      "title": "Front-end",
+      "description": "Desenvolvimento de interfaces web utilizando HTML, CSS e JavaScript, com foco em criar experiências de usuário intuitivas e responsivas."
+    },
+    {
+      "id": 2,
+      "src": "./img/product-chain-1.png",
+      "title": "Back-end",
+      "description": "Desenvolvimento de servidores, bancos de dados e APIs para suportar aplicações web, garantindo desempenho, segurança e escalabilidade."
+    },
+    {
+      "id": 3,
+      "src": "./img/feather-pen-2.png",
+      "title": "UI & UX Design",
+      "description": "Implementação de práticas de integração contínua, entrega contínua e automação de infraestrutura para melhorar a eficiência do desenvolvimento e operações."
+    },
+    {
+      "id": 4,
+      "src": "./img/tag-1.png",
+      "title": "Tech & User Support",
+      "description": "Atendimento focado na resolução de problemas técnicos e suporte ao usuário, garantindo uma comunicação clara, empática e eficiente."
+    }
+  ],
+
+  "portfolio": [
+    {
+      "id": 1,
+      "images": [
+        "./fotosProjetos/compass1.png",
+        "./fotosProjetos/compass2.png",
+        "./fotosProjetos/compass3.png",
+        "./fotosProjetos/compass4.png",
+        "./fotosProjetos/compass5.png"
+      ],
+      "carousel": true,
+      "title": "Compass System",
+      "description": "Sistema completo de planejamento de viagens com app mobile Flutter para clientes, painel administrativo para agentes e API REST em Java 17 com Spring Boot e PostgreSQL.",
+      "link": "Ver no GitHub",
+      "github": "https://github.com/rafinha-as-br/compass_system",
+      "tags": ["Flutter", "Java", "Spring Boot", "PostgreSQL", "Docker"]
+    },
+    {
+      "id": 2,
+      "images": ["./fotosProjetos/iVote.png"],
+      "carousel": false,
+      "title": "iVotes",
+      "description": "Sistema de eleição em tempo real desenvolvido com Node.js, Express e Socket.io. Projeto universitário de Sistemas Distribuídos com comunicação em tempo real via WebSockets.",
+      "link": "Ver no GitHub",
+      "github": "https://github.com/LuizLenz1/app_Votes",
+      "tags": ["Node.js", "Express", "Socket.io", "gRPC"]
+    },
+    {
+      "id": 3,
+      "images": ["./img/placeholder-image-2.png"],
+      "carousel": false,
+      "title": "Modela",
+      "description": "Plataforma desenvolvida para conectar modelos fotográficos e fotógrafos, facilitando o agendamento de sessões e a gestão de portfólios profissionais.",
+      "link": "Ver no GitHub",
+      "github": "https://github.com/gabiadara/Modela",
+      "tags": ["Web", "Design", "Portfolio"]
+    }
+  ]
+}
