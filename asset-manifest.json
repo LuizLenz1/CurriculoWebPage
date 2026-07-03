@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/CurriculoWebPage/static/css/main.b1f068e1.css",
+    "main.js": "/CurriculoWebPage/static/js/main.d4e64278.js",
+    "index.html": "/CurriculoWebPage/index.html",
+    "main.b1f068e1.css.map": "/CurriculoWebPage/static/css/main.b1f068e1.css.map",
+    "main.d4e64278.js.map": "/CurriculoWebPage/static/js/main.d4e64278.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b1f068e1.css",
+    "static/js/main.d4e64278.js"
+  ]
+}
