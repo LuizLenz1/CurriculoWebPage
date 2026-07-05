@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/CurriculoWebPage/static/css/main.b1f068e1.css",
-    "main.js": "/CurriculoWebPage/static/js/main.d4e64278.js",
+    "main.css": "/CurriculoWebPage/static/css/main.900b92ae.css",
+    "main.js": "/CurriculoWebPage/static/js/main.af013482.js",
     "index.html": "/CurriculoWebPage/index.html",
-    "main.b1f068e1.css.map": "/CurriculoWebPage/static/css/main.b1f068e1.css.map",
-    "main.d4e64278.js.map": "/CurriculoWebPage/static/js/main.d4e64278.js.map"
+    "main.900b92ae.css.map": "/CurriculoWebPage/static/css/main.900b92ae.css.map",
+    "main.af013482.js.map": "/CurriculoWebPage/static/js/main.af013482.js.map"
   },
   "entrypoints": [
-    "static/css/main.b1f068e1.css",
-    "static/js/main.d4e64278.js"
+    "static/css/main.900b92ae.css",
+    "static/js/main.af013482.js"
   ]
 }
