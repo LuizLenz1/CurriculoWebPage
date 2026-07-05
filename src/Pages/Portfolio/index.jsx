@@ -1,6 +1,6 @@
 import { useState, useEffect, useCallback } from "react";
 import data from "../../data/index.json";
-import Footer from "../Home/Footer";
+import Footer from "../../components/Footer";
 
 /* ── Carrossel para projetos com múltiplas imagens ── */
 function ProjectCarousel({ images }) {
@@ -35,7 +35,7 @@ function ProjectCarousel({ images }) {
         className={`carousel--slide ${isTransitioning ? "carousel--fade-out" : "carousel--fade-in"}`}
       >
         <img
-          src={images[current]}
+          src={`${process.env.PUBLIC_URL}/${images[current].replace(/^\.?\//, '')}`}
           alt={`Slide ${current + 1}`}
           className="carousel--img"
           loading="lazy"
@@ -85,7 +85,7 @@ function ProjectCard({ item }) {
           <ProjectCarousel images={item.images} />
         ) : (
           <img
-            src={item.images?.[0]}
+            src={`${process.env.PUBLIC_URL}/${item.images?.[0].replace(/^\.?\//, '')}`}
             alt={item.title}
             loading="lazy"
             className="portfolio--static--img"

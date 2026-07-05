@@ -1,30 +1,27 @@
 {
   "skills": [
     {
-      "id": 1,
-      "src": "./img/feather-pen-1.png",
+      "id": "frontend",
       "title": "Front-end",
-      "description": "Desenvolvimento de interfaces web utilizando HTML, CSS e JavaScript, com foco em criar experiências de usuário intuitivas e responsivas."
+      "description": "Desenvolvimento de interfaces web utilizando HTML, CSS, JavaScript e Node com foco em criar experiências de usuário intuitivas e responsivas."
     },
     {
-      "id": 2,
-      "src": "./img/product-chain-1.png",
+      "id": "backend",
       "title": "Back-end",
-      "description": "Desenvolvimento de servidores, bancos de dados e APIs para suportar aplicações web, garantindo desempenho, segurança e escalabilidade."
+      "description": "Desenvolvimento de APIs e bancos de dados para suportar aplicações web, garantindo desempenho, segurança e escalabilidade."
     },
     {
-      "id": 3,
-      "src": "./img/feather-pen-2.png",
-      "title": "UI & UX Design",
-      "description": "Implementação de práticas de integração contínua, entrega contínua e automação de infraestrutura para melhorar a eficiência do desenvolvimento e operações."
+      "id": "hardware",
+      "title": "Hardware & Manutenção",
+      "description": "Compreensão prática de arquitetura de computadores e manutenção de hardware. Autonomia para diagnósticos avançados, reparos em componentes físicos e instalação de drivers e periféricos."
     },
     {
-      "id": 4,
-      "src": "./img/tag-1.png",
-      "title": "Tech & User Support",
-      "description": "Atendimento focado na resolução de problemas técnicos e suporte ao usuário, garantindo uma comunicação clara, empática e eficiente."
+      "id": "infra",
+      "title": "Sistemas & Infraestrutura",
+      "description": "Forte vivência na configuração e administração de ambientes operacionais, com foco no ecossistema Linux. Gerenciamento de partições, ajustes de BIOS e configuração de redes locais e servidores."
     }
   ],
+
 
   "portfolio": [
     {
@@ -55,13 +52,19 @@
     },
     {
       "id": 3,
-      "images": ["./img/placeholder-image-2.png"],
-      "carousel": false,
+      "images": [
+        "./fotosProjetos/modela1.png",
+        "./fotosProjetos/modela2.png",
+        "./fotosProjetos/modela3.png",
+        "./fotosProjetos/modela4.png",
+        "./fotosProjetos/modela6.png"
+      ],
+      "carousel": true,
       "title": "Modela",
       "description": "Plataforma desenvolvida para conectar modelos fotográficos e fotógrafos, facilitando o agendamento de sessões e a gestão de portfólios profissionais.",
       "link": "Ver no GitHub",
       "github": "https://github.com/gabiadara/Modela",
-      "tags": ["Web", "Design", "Portfolio"]
+      "tags": ["Mobile", "Design", "Portfolio"]
     }
   ]
 }

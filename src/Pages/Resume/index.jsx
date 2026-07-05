@@ -1,4 +1,4 @@
-import Footer from "../Home/Footer";
+import Footer from "../../components/Footer";
 
 export default function Resume() {
   return (
@@ -10,10 +10,6 @@ export default function Resume() {
           <div className="resume--hero--content">
             <p className="section--title">Currículo</p>
             <h1 className="resume--hero--title">Luiz Gustavo Ploner Lenzi</h1>
-            <p className="resume--hero--subtitle">
-              Estudante de Análise e Desenvolvimento de Sistemas em busca da primeira
-              oportunidade profissional na área de Suporte e TI.
-            </p>
             <div className="resume--hero--contacts">
               <a href="mailto:lu1zgustavolenz1@gmail.com" className="resume--contact--link">
                 <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -31,7 +27,7 @@ export default function Resume() {
                 <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                   <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.15 3.43 2 2 0 0 1 3.12 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 8a16 16 0 0 0 6 6l.27-.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21 16z"/>
                 </svg>
-                (49) 99925-0934 — Gaspar, SC
+                (49) 99925-0934
               </span>
             </div>
           </div>
@@ -42,7 +38,6 @@ export default function Resume() {
           {/* ── FORMAÇÃO ACADÊMICA ── */}
           <section className="resume--section">
             <div className="resume--section--header">
-              <span className="resume--section--icon">🎓</span>
               <h2 className="resume--section--title">Formação Acadêmica</h2>
             </div>
             <div className="resume--timeline">
@@ -67,7 +62,6 @@ export default function Resume() {
           {/* ── CURSOS COMPLEMENTARES ── */}
           <section className="resume--section">
             <div className="resume--section--header">
-              <span className="resume--section--icon">📚</span>
               <h2 className="resume--section--title">Cursos Complementares</h2>
             </div>
             <div className="resume--timeline">
@@ -126,7 +120,6 @@ export default function Resume() {
           {/* ── EXPERIÊNCIA PRÁTICA E ACADÊMICA ── */}
           <section className="resume--section">
             <div className="resume--section--header">
-              <span className="resume--section--icon">💻</span>
               <h2 className="resume--section--title">Experiência Prática e Acadêmica</h2>
             </div>
             <p className="resume--note">
@@ -188,22 +181,6 @@ export default function Resume() {
 
 
 
-          {/* ── IDIOMAS ── */}
-          <section className="resume--section">
-            <div className="resume--section--header">
-              <span className="resume--section--icon">🌐</span>
-              <h2 className="resume--section--title">Idiomas</h2>
-            </div>
-            <div className="resume--lang--grid">
-              <div className="resume--lang--item">
-                <span className="resume--lang--name">Inglês</span>
-                <span className="resume--lang--level">Intermediário (B1)</span>
-                <div className="resume--lang--bar">
-                  <div className="resume--lang--bar--fill" style={{ width: "55%" }}></div>
-                </div>
-              </div>
-            </div>
-          </section>
 
         </div>
       </main>

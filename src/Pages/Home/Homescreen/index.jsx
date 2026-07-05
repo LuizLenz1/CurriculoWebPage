@@ -1,4 +1,4 @@
-import Footer from "../Footer";
+import Footer from "../../../components/Footer";
 import HeroSection from "../HeroSection";
 import MySkills from "../MySkills";
 
